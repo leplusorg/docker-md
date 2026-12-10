@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to process Mardown and text files (`pandoc`, `markdown`, `prettier`...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](md/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-md/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-md/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-md/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-md/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/md)](https://hub.docker.com/r/leplusorg/md)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/md)](https://hub.docker.com/r/leplusorg/md)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-md?sort=semver)](https://hub.docker.com/r/leplusorg/md)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10081/badge)](https://bestpractices.coreinfrastructure.org/projects/11220)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11220/badge)](https://www.bestpractices.dev/projects/11220)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-md/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-md)
 
 ## Example without using the filesystem
