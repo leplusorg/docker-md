@@ -19,16 +19,16 @@ RUN apk upgrade --no-cache \
     aspell-fr=0.50.3-r0 \
     aspell-ru=0.99_p7-r2 \
     aspell-uk=1.4.0-r3 \
-    coreutils=9.11-r0 \
+    coreutils=9.11-r3 \
     curl=8.23.0-r0 \
-    git=2.54.1-r0 \
+    git=2.56.1-r0 \
     go-md2man=2.0.7-r13 \
     jq=1.8.2-r0 \
     markdown=1.0.1-r3 \
     npm=12.2.3-r0 \
-    pandoc-cli=3.10-r0 \
-    pipx=1.14.0-r0 \
-    py3-pip=26.1.2-r1 \
+    pandoc-cli=3.14-r0 \
+    pipx=1.18.16-r0 \
+    py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
