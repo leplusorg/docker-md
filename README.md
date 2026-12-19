@@ -1,6 +1,8 @@
 # Markdown
 
-Multi-platform Docker container with utilities to process Mardown and text files (`pandoc`, `markdown`, `prettier`...).
+Multi-platform Docker image and GitHub Action with utilities to process Markdown and text files and convert them to HTML and other formats (`pandoc`, `markdown`, `prettier`, `mdformat`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/md).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](md/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-md/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-md/actions?query=workflow:"Docker"+branch:main)
