@@ -79,7 +79,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Convert Markdown to HTML
-        uses: leplusorg/docker-md@v3.25.0
+        uses: leplusorg/docker-md@0047dee61020e52a2fe7340248f3e9a06094ba7d # v3.25.0
         with:
           args: pandoc -o output.html input.md
 ```
@@ -100,7 +100,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Convert Markdown to HTML
-  uses: leplusorg/docker-md@v3.25.0
+  uses: leplusorg/docker-md@0047dee61020e52a2fe7340248f3e9a06094ba7d # v3.25.0
   with:
     network: default
     args: pandoc -o output.html input.md
@@ -128,10 +128,11 @@ The action runs the `leplusorg/md` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`md/Dockerfile`](md/Dockerfile), which is also what names each release), so
 pinning to the release's full commit SHA works the same way and is the safest
-option, since a SHA cannot be moved like a tag can:
+option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-md@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-md@0047dee61020e52a2fe7340248f3e9a06094ba7d # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
